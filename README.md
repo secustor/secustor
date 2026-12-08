@@ -25,7 +25,7 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### ⭐ Latest projects I've starred
 
-- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10673⭐
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10675⭐
 - [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 427⭐
 - [redhat-developer/rhdh-plugins](https://github.com/redhat-developer/rhdh-plugins) 54⭐
 - [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 618⭐
