@@ -12,8 +12,8 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### 🚀 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.20.2](https://github.com/renovatebot/renovate/releases/tag/45.20.2), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [containerbase/base](https://github.com/containerbase/base) ([15.1.16](https://github.com/containerbase/base/releases/tag/15.1.16), 1 day ago) - The containerbase project&#39;s base image source
+- [containerbase/base](https://github.com/containerbase/base) ([14.70.3](https://github.com/containerbase/base/releases/tag/14.70.3), today) - The containerbase project&#39;s base image source
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.20.7](https://github.com/renovatebot/renovate/releases/tag/45.20.7), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) ([oxlint_v1.97.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0), 1 day ago) - ⚓ A collection of high-performance JavaScript tools.
 - [secustor/renovate-config-debugger](https://github.com/secustor/renovate-config-debugger) ([v0.5.2](https://github.com/secustor/renovate-config-debugger/releases/tag/v0.5.2), 3 days ago) - Validate and visiualize how your Renovate configurations merge
 - [vale-cli/vale](https://github.com/vale-cli/vale) ([v3.30.0](https://github.com/vale-cli/vale/releases/tag/v3.30.0), 3 days ago) - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
@@ -25,14 +25,14 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### ⭐ Latest projects I've starred
 
-- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10539⭐
-- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 426⭐
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10673⭐
+- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 427⭐
 - [redhat-developer/rhdh-plugins](https://github.com/redhat-developer/rhdh-plugins) 54⭐
-- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 616⭐
+- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 618⭐
 - [meiji163/gh-notify](https://github.com/meiji163/gh-notify) 352⭐
 - [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 300⭐
 - [CycloneDX/transparency-exchange-api](https://github.com/CycloneDX/transparency-exchange-api) 125⭐
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194638⭐
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194633⭐
 - [canonical/chisel](https://github.com/canonical/chisel) 434⭐
 - [werf/nelm](https://github.com/werf/nelm) 1122⭐
 
