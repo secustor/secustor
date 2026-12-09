@@ -12,9 +12,9 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### 🚀 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.23.2](https://github.com/renovatebot/renovate/releases/tag/45.23.2), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.2](https://github.com/renovatebot/renovate/releases/tag/45.25.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [containerbase/base](https://github.com/containerbase/base) ([15.1.22](https://github.com/containerbase/base/releases/tag/15.1.22), today) - The containerbase project&#39;s base image source
 - [backstage/backstage](https://github.com/backstage/backstage) ([v1.58.0-next.2](https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2), 1 day ago) - Backstage is an open framework for building developer portals
-- [containerbase/base](https://github.com/containerbase/base) ([15.1.20](https://github.com/containerbase/base/releases/tag/15.1.20), 1 day ago) - The containerbase project&#39;s base image source
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) ([oxlint_v1.97.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0), 2 days ago) - ⚓ A collection of high-performance JavaScript tools.
 - [secustor/renovate-config-debugger](https://github.com/secustor/renovate-config-debugger) ([v0.5.2](https://github.com/secustor/renovate-config-debugger/releases/tag/v0.5.2), 4 days ago) - Validate and visiualize how your Renovate configurations merge
 - [vale-cli/vale](https://github.com/vale-cli/vale) ([v3.30.0](https://github.com/vale-cli/vale/releases/tag/v3.30.0), 4 days ago) - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
@@ -25,14 +25,14 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### ⭐ Latest projects I've starred
 
-- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10724⭐
-- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 428⭐
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10807⭐
+- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 429⭐
 - [redhat-developer/rhdh-plugins](https://github.com/redhat-developer/rhdh-plugins) 54⭐
-- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 619⭐
-- [meiji163/gh-notify](https://github.com/meiji163/gh-notify) 352⭐
-- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 301⭐
+- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 622⭐
+- [meiji163/gh-notify](https://github.com/meiji163/gh-notify) 353⭐
+- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 302⭐
 - [CycloneDX/transparency-exchange-api](https://github.com/CycloneDX/transparency-exchange-api) 125⭐
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194638⭐
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194634⭐
 - [canonical/chisel](https://github.com/canonical/chisel) 434⭐
 - [werf/nelm](https://github.com/werf/nelm) 1122⭐
 
