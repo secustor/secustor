@@ -12,27 +12,27 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### 🚀 Latest releases I've contributed to
 
-- [containerbase/base](https://github.com/containerbase/base) ([14.70.3](https://github.com/containerbase/base/releases/tag/14.70.3), today) - The containerbase project&#39;s base image source
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.20.7](https://github.com/renovatebot/renovate/releases/tag/45.20.7), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [oxc-project/oxc](https://github.com/oxc-project/oxc) ([oxlint_v1.97.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0), 1 day ago) - ⚓ A collection of high-performance JavaScript tools.
-- [secustor/renovate-config-debugger](https://github.com/secustor/renovate-config-debugger) ([v0.5.2](https://github.com/secustor/renovate-config-debugger/releases/tag/v0.5.2), 3 days ago) - Validate and visiualize how your Renovate configurations merge
-- [vale-cli/vale](https://github.com/vale-cli/vale) ([v3.30.0](https://github.com/vale-cli/vale/releases/tag/v3.30.0), 3 days ago) - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
-- [backstage/backstage](https://github.com/backstage/backstage) ([v1.58.0-next.1](https://github.com/backstage/backstage/releases/tag/v1.58.0-next.1), 1 week ago) - Backstage is an open framework for building developer portals
-- [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router) ([latest-main](https://github.com/theagentrouter/agent-router/releases/tag/latest-main), 1 week ago) - Manages Unified Access to Generative AI Services built on Envoy Gateway
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.23.2](https://github.com/renovatebot/renovate/releases/tag/45.23.2), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [backstage/backstage](https://github.com/backstage/backstage) ([v1.58.0-next.2](https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2), 1 day ago) - Backstage is an open framework for building developer portals
+- [containerbase/base](https://github.com/containerbase/base) ([15.1.20](https://github.com/containerbase/base/releases/tag/15.1.20), 1 day ago) - The containerbase project&#39;s base image source
+- [oxc-project/oxc](https://github.com/oxc-project/oxc) ([oxlint_v1.97.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0), 2 days ago) - ⚓ A collection of high-performance JavaScript tools.
+- [secustor/renovate-config-debugger](https://github.com/secustor/renovate-config-debugger) ([v0.5.2](https://github.com/secustor/renovate-config-debugger/releases/tag/v0.5.2), 4 days ago) - Validate and visiualize how your Renovate configurations merge
+- [vale-cli/vale](https://github.com/vale-cli/vale) ([v3.30.0](https://github.com/vale-cli/vale/releases/tag/v3.30.0), 4 days ago) - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
+- [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router) ([latest-main](https://github.com/theagentrouter/agent-router/releases/tag/latest-main), 2 weeks ago) - Manages Unified Access to Generative AI Services built on Envoy Gateway
 - [secustor/helm-charts](https://github.com/secustor/helm-charts) ([immich-2.0.16](https://github.com/secustor/helm-charts/releases/tag/immich-2.0.16), 2 weeks ago) - Contains Helm charts maintained by myself
 - [secustor/backstage-plugins](https://github.com/secustor/backstage-plugins) ([@secustor/backstage-plugin-scaffolder-backend-module-filter-utilities@0.5.0](https://github.com/secustor/backstage-plugins/releases/tag/%40secustor/backstage-plugin-scaffolder-backend-module-filter-utilities%400.5.0), 1 month ago) - contains backstage plugins written and maintained by myself
 - [awslabs/backstage-plugins-for-aws](https://github.com/awslabs/backstage-plugins-for-aws) ([@aws/genai-plugin-for-backstage-backend@0.8.0](https://github.com/awslabs/backstage-plugins-for-aws/releases/tag/%40aws/genai-plugin-for-backstage-backend%400.8.0), 4 months ago) - AWS plugins for Backstage
 
 #### ⭐ Latest projects I've starred
 
-- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10675⭐
-- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 427⭐
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10724⭐
+- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 428⭐
 - [redhat-developer/rhdh-plugins](https://github.com/redhat-developer/rhdh-plugins) 54⭐
-- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 618⭐
+- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 619⭐
 - [meiji163/gh-notify](https://github.com/meiji163/gh-notify) 352⭐
-- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 300⭐
+- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 301⭐
 - [CycloneDX/transparency-exchange-api](https://github.com/CycloneDX/transparency-exchange-api) 125⭐
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194633⭐
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194638⭐
 - [canonical/chisel](https://github.com/canonical/chisel) 434⭐
 - [werf/nelm](https://github.com/werf/nelm) 1122⭐
 
