@@ -25,14 +25,14 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### ⭐ Latest projects I've starred
 
-- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10821⭐
-- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 431⭐
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10823⭐
+- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 432⭐
 - [redhat-developer/rhdh-plugins](https://github.com/redhat-developer/rhdh-plugins) 54⭐
 - [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 623⭐
 - [meiji163/gh-notify](https://github.com/meiji163/gh-notify) 353⭐
-- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 303⭐
+- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 304⭐
 - [CycloneDX/transparency-exchange-api](https://github.com/CycloneDX/transparency-exchange-api) 125⭐
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194631⭐
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194632⭐
 - [canonical/chisel](https://github.com/canonical/chisel) 434⭐
 - [werf/nelm](https://github.com/werf/nelm) 1122⭐
 
