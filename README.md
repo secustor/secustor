@@ -12,8 +12,8 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### 🚀 Latest releases I've contributed to
 
+- [containerbase/base](https://github.com/containerbase/base) ([14.70.6](https://github.com/containerbase/base/releases/tag/14.70.6), today) - The containerbase project&#39;s base image source
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.3](https://github.com/renovatebot/renovate/releases/tag/45.25.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [containerbase/base](https://github.com/containerbase/base) ([15.1.22](https://github.com/containerbase/base/releases/tag/15.1.22), 1 day ago) - The containerbase project&#39;s base image source
 - [backstage/backstage](https://github.com/backstage/backstage) ([v1.58.0-next.2](https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2), 2 days ago) - Backstage is an open framework for building developer portals
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) ([oxlint_v1.97.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0), 3 days ago) - ⚓ A collection of high-performance JavaScript tools.
 - [secustor/renovate-config-debugger](https://github.com/secustor/renovate-config-debugger) ([v0.5.2](https://github.com/secustor/renovate-config-debugger/releases/tag/v0.5.2), 5 days ago) - Validate and visiualize how your Renovate configurations merge
@@ -25,14 +25,14 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### ⭐ Latest projects I've starred
 
-- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10808⭐
-- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 430⭐
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10821⭐
+- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 431⭐
 - [redhat-developer/rhdh-plugins](https://github.com/redhat-developer/rhdh-plugins) 54⭐
-- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 622⭐
+- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 623⭐
 - [meiji163/gh-notify](https://github.com/meiji163/gh-notify) 353⭐
-- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 302⭐
+- [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 303⭐
 - [CycloneDX/transparency-exchange-api](https://github.com/CycloneDX/transparency-exchange-api) 125⭐
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194634⭐
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194631⭐
 - [canonical/chisel](https://github.com/canonical/chisel) 434⭐
 - [werf/nelm](https://github.com/werf/nelm) 1122⭐
 
