@@ -12,12 +12,12 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### 🚀 Latest releases I've contributed to
 
-- [containerbase/base](https://github.com/containerbase/base) ([14.70.6](https://github.com/containerbase/base/releases/tag/14.70.6), today) - The containerbase project&#39;s base image source
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.3](https://github.com/renovatebot/renovate/releases/tag/45.25.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [backstage/backstage](https://github.com/backstage/backstage) ([v1.58.0-next.2](https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2), 2 days ago) - Backstage is an open framework for building developer portals
-- [oxc-project/oxc](https://github.com/oxc-project/oxc) ([oxlint_v1.97.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0), 3 days ago) - ⚓ A collection of high-performance JavaScript tools.
-- [secustor/renovate-config-debugger](https://github.com/secustor/renovate-config-debugger) ([v0.5.2](https://github.com/secustor/renovate-config-debugger/releases/tag/v0.5.2), 5 days ago) - Validate and visiualize how your Renovate configurations merge
-- [vale-cli/vale](https://github.com/vale-cli/vale) ([v3.30.0](https://github.com/vale-cli/vale/releases/tag/v3.30.0), 5 days ago) - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.28.5](https://github.com/renovatebot/renovate/releases/tag/45.28.5), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [secustor/renovate-config-debugger](https://github.com/secustor/renovate-config-debugger) ([v0.6.0](https://github.com/secustor/renovate-config-debugger/releases/tag/v0.6.0), 1 day ago) - Validate and visiualize how your Renovate configurations merge
+- [containerbase/base](https://github.com/containerbase/base) ([15.1.24](https://github.com/containerbase/base/releases/tag/15.1.24), 1 day ago) - The containerbase project&#39;s base image source
+- [backstage/backstage](https://github.com/backstage/backstage) ([v1.58.0-next.2](https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2), 3 days ago) - Backstage is an open framework for building developer portals
+- [oxc-project/oxc](https://github.com/oxc-project/oxc) ([oxlint_v1.97.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0), 4 days ago) - ⚓ A collection of high-performance JavaScript tools.
+- [vale-cli/vale](https://github.com/vale-cli/vale) ([v3.30.0](https://github.com/vale-cli/vale/releases/tag/v3.30.0), 6 days ago) - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
 - [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router) ([latest-main](https://github.com/theagentrouter/agent-router/releases/tag/latest-main), 2 weeks ago) - Manages Unified Access to Generative AI Services built on Envoy Gateway
 - [secustor/helm-charts](https://github.com/secustor/helm-charts) ([immich-2.0.16](https://github.com/secustor/helm-charts/releases/tag/immich-2.0.16), 3 weeks ago) - Contains Helm charts maintained by myself
 - [secustor/backstage-plugins](https://github.com/secustor/backstage-plugins) ([@secustor/backstage-plugin-scaffolder-backend-module-filter-utilities@0.5.0](https://github.com/secustor/backstage-plugins/releases/tag/%40secustor/backstage-plugin-scaffolder-backend-module-filter-utilities%400.5.0), 1 month ago) - contains backstage plugins written and maintained by myself
@@ -25,16 +25,16 @@ Mostly working right now on building an IDP @n26 and these OSS projects:
 
 #### ⭐ Latest projects I've starred
 
-- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10823⭐
-- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 432⭐
+- [immichFrame/ImmichFrame](https://github.com/immichFrame/ImmichFrame) 2490⭐
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) 10850⭐
+- [github/gh-actions-lock](https://github.com/github/gh-actions-lock) 433⭐
 - [redhat-developer/rhdh-plugins](https://github.com/redhat-developer/rhdh-plugins) 54⭐
-- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 623⭐
+- [llmmanorg/llmman](https://github.com/llmmanorg/llmman) 626⭐
 - [meiji163/gh-notify](https://github.com/meiji163/gh-notify) 353⭐
 - [alpha-omega-security/scrutineer](https://github.com/alpha-omega-security/scrutineer) 304⭐
 - [CycloneDX/transparency-exchange-api](https://github.com/CycloneDX/transparency-exchange-api) 125⭐
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194632⭐
-- [canonical/chisel](https://github.com/canonical/chisel) 434⭐
-- [werf/nelm](https://github.com/werf/nelm) 1122⭐
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 194628⭐
+- [canonical/chisel](https://github.com/canonical/chisel) 435⭐
 
 
 
